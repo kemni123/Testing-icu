@@ -1,0 +1,3332 @@
+[
+  {
+    "Time": "Time",
+    "Parameter": "Parameter",
+    "Value": "Value"
+  },
+  {
+    "Time": "Time",
+    "Parameter": "Parameter",
+    "Value": "Value"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "RecordID",
+    "Value": "142393"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Age",
+    "Value": "21"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Gender",
+    "Value": "1"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Height",
+    "Value": "182.9"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "ICUType",
+    "Value": "4"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Weight",
+    "Value": "77.1"
+  },
+  {
+    "Time": "00:02",
+    "Parameter": "HR",
+    "Value": "112"
+  },
+  {
+    "Time": "00:02",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "00:12",
+    "Parameter": "HR",
+    "Value": "124"
+  },
+  {
+    "Time": "00:12",
+    "Parameter": "NIDiasABP",
+    "Value": "32"
+  },
+  {
+    "Time": "00:12",
+    "Parameter": "NIMAP",
+    "Value": "55"
+  },
+  {
+    "Time": "00:12",
+    "Parameter": "NISysABP",
+    "Value": "107"
+  },
+  {
+    "Time": "00:12",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "00:17",
+    "Parameter": "HR",
+    "Value": "113"
+  },
+  {
+    "Time": "00:17",
+    "Parameter": "NIDiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "00:17",
+    "Parameter": "NIMAP",
+    "Value": "83"
+  },
+  {
+    "Time": "00:17",
+    "Parameter": "NISysABP",
+    "Value": "125"
+  },
+  {
+    "Time": "00:17",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "00:22",
+    "Parameter": "HR",
+    "Value": "111"
+  },
+  {
+    "Time": "00:22",
+    "Parameter": "NIDiasABP",
+    "Value": "35"
+  },
+  {
+    "Time": "00:22",
+    "Parameter": "NIMAP",
+    "Value": "56"
+  },
+  {
+    "Time": "00:22",
+    "Parameter": "NISysABP",
+    "Value": "101"
+  },
+  {
+    "Time": "00:22",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "00:27",
+    "Parameter": "HR",
+    "Value": "107"
+  },
+  {
+    "Time": "00:27",
+    "Parameter": "NIDiasABP",
+    "Value": "32"
+  },
+  {
+    "Time": "00:27",
+    "Parameter": "NIMAP",
+    "Value": "60"
+  },
+  {
+    "Time": "00:27",
+    "Parameter": "NISysABP",
+    "Value": "125"
+  },
+  {
+    "Time": "00:27",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "00:32",
+    "Parameter": "Temp",
+    "Value": "35.3"
+  },
+  {
+    "Time": "00:41",
+    "Parameter": "pH",
+    "Value": "7.2"
+  },
+  {
+    "Time": "00:41",
+    "Parameter": "Lactate",
+    "Value": "4.5"
+  },
+  {
+    "Time": "00:41",
+    "Parameter": "PaCO2",
+    "Value": "45"
+  },
+  {
+    "Time": "00:41",
+    "Parameter": "PaO2",
+    "Value": "78"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "DiasABP",
+    "Value": "30"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "FiO2",
+    "Value": "1"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "HR",
+    "Value": "100"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "MAP",
+    "Value": "50"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "NIDiasABP",
+    "Value": "29"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "NIMAP",
+    "Value": "48"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "NISysABP",
+    "Value": "83"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "SysABP",
+    "Value": "103"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "Temp",
+    "Value": "35.1"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "Urine",
+    "Value": "190"
+  },
+  {
+    "Time": "00:47",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "00:52",
+    "Parameter": "DiasABP",
+    "Value": "29"
+  },
+  {
+    "Time": "00:52",
+    "Parameter": "HR",
+    "Value": "100"
+  },
+  {
+    "Time": "00:52",
+    "Parameter": "MAP",
+    "Value": "48"
+  },
+  {
+    "Time": "00:52",
+    "Parameter": "SysABP",
+    "Value": "91"
+  },
+  {
+    "Time": "00:52",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "01:02",
+    "Parameter": "HCT",
+    "Value": "22.7"
+  },
+  {
+    "Time": "01:07",
+    "Parameter": "DiasABP",
+    "Value": "27"
+  },
+  {
+    "Time": "01:07",
+    "Parameter": "HR",
+    "Value": "100"
+  },
+  {
+    "Time": "01:07",
+    "Parameter": "MAP",
+    "Value": "45"
+  },
+  {
+    "Time": "01:07",
+    "Parameter": "SysABP",
+    "Value": "85"
+  },
+  {
+    "Time": "01:07",
+    "Parameter": "Temp",
+    "Value": "35.7"
+  },
+  {
+    "Time": "01:07",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "01:22",
+    "Parameter": "pH",
+    "Value": "7.23"
+  },
+  {
+    "Time": "01:22",
+    "Parameter": "Lactate",
+    "Value": "5.3"
+  },
+  {
+    "Time": "01:22",
+    "Parameter": "PaCO2",
+    "Value": "43"
+  },
+  {
+    "Time": "01:22",
+    "Parameter": "PaO2",
+    "Value": "82"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "DiasABP",
+    "Value": "30"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "FiO2",
+    "Value": "1"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "HR",
+    "Value": "104"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "MAP",
+    "Value": "49"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "SysABP",
+    "Value": "82"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "Temp",
+    "Value": "36.8"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "Urine",
+    "Value": "110"
+  },
+  {
+    "Time": "01:47",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "02:02",
+    "Parameter": "DiasABP",
+    "Value": "29"
+  },
+  {
+    "Time": "02:02",
+    "Parameter": "HR",
+    "Value": "109"
+  },
+  {
+    "Time": "02:02",
+    "Parameter": "MAP",
+    "Value": "45"
+  },
+  {
+    "Time": "02:02",
+    "Parameter": "SysABP",
+    "Value": "75"
+  },
+  {
+    "Time": "02:02",
+    "Parameter": "Temp",
+    "Value": "37.3"
+  },
+  {
+    "Time": "02:02",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "DiasABP",
+    "Value": "42"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "HR",
+    "Value": "110"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "MAP",
+    "Value": "56"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "SysABP",
+    "Value": "80"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "Temp",
+    "Value": "37.3"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "Urine",
+    "Value": "80"
+  },
+  {
+    "Time": "02:47",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "02:52",
+    "Parameter": "DiasABP",
+    "Value": "41"
+  },
+  {
+    "Time": "02:52",
+    "Parameter": "HR",
+    "Value": "109"
+  },
+  {
+    "Time": "02:52",
+    "Parameter": "MAP",
+    "Value": "57"
+  },
+  {
+    "Time": "02:52",
+    "Parameter": "SysABP",
+    "Value": "82"
+  },
+  {
+    "Time": "02:52",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "BUN",
+    "Value": "13"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "Creatinine",
+    "Value": "0.8"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "Glucose",
+    "Value": "92"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "HCO3",
+    "Value": "19"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "HCT",
+    "Value": "32.5"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "Mg",
+    "Value": "1.3"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "Platelets",
+    "Value": "112"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "K",
+    "Value": "4.1"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "Na",
+    "Value": "140"
+  },
+  {
+    "Time": "03:29",
+    "Parameter": "WBC",
+    "Value": "10.9"
+  },
+  {
+    "Time": "03:36",
+    "Parameter": "pH",
+    "Value": "7.26"
+  },
+  {
+    "Time": "03:36",
+    "Parameter": "Lactate",
+    "Value": "4.8"
+  },
+  {
+    "Time": "03:36",
+    "Parameter": "PaCO2",
+    "Value": "47"
+  },
+  {
+    "Time": "03:36",
+    "Parameter": "PaO2",
+    "Value": "74"
+  },
+  {
+    "Time": "04:10",
+    "Parameter": "pH",
+    "Value": "7.22"
+  },
+  {
+    "Time": "04:10",
+    "Parameter": "PaCO2",
+    "Value": "54"
+  },
+  {
+    "Time": "04:10",
+    "Parameter": "PaO2",
+    "Value": "56"
+  },
+  {
+    "Time": "04:16",
+    "Parameter": "HCT",
+    "Value": "34.3"
+  },
+  {
+    "Time": "04:16",
+    "Parameter": "Platelets",
+    "Value": "96"
+  },
+  {
+    "Time": "04:16",
+    "Parameter": "WBC",
+    "Value": "9.7"
+  },
+  {
+    "Time": "04:42",
+    "Parameter": "Lactate",
+    "Value": "3.2"
+  },
+  {
+    "Time": "05:52",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "05:52",
+    "Parameter": "HR",
+    "Value": "115"
+  },
+  {
+    "Time": "05:52",
+    "Parameter": "MAP",
+    "Value": "92"
+  },
+  {
+    "Time": "05:52",
+    "Parameter": "SysABP",
+    "Value": "138"
+  },
+  {
+    "Time": "05:52",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "05:57",
+    "Parameter": "DiasABP",
+    "Value": "90"
+  },
+  {
+    "Time": "05:57",
+    "Parameter": "HR",
+    "Value": "112"
+  },
+  {
+    "Time": "05:57",
+    "Parameter": "MAP",
+    "Value": "109"
+  },
+  {
+    "Time": "05:57",
+    "Parameter": "SysABP",
+    "Value": "160"
+  },
+  {
+    "Time": "05:57",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "BUN",
+    "Value": "12"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "Creatinine",
+    "Value": "0.8"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "Glucose",
+    "Value": "108"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "HCO3",
+    "Value": "22"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "HCT",
+    "Value": "37.8"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "Mg",
+    "Value": "1.1"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "Platelets",
+    "Value": "80"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "K",
+    "Value": "5.3"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "Na",
+    "Value": "137"
+  },
+  {
+    "Time": "06:04",
+    "Parameter": "WBC",
+    "Value": "10.5"
+  },
+  {
+    "Time": "06:11",
+    "Parameter": "pH",
+    "Value": "7.27"
+  },
+  {
+    "Time": "06:11",
+    "Parameter": "Lactate",
+    "Value": "1.6"
+  },
+  {
+    "Time": "06:11",
+    "Parameter": "PaCO2",
+    "Value": "50"
+  },
+  {
+    "Time": "06:11",
+    "Parameter": "PaO2",
+    "Value": "60"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "DiasABP",
+    "Value": "74"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "FiO2",
+    "Value": "0.8"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "HR",
+    "Value": "116"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "MAP",
+    "Value": "98"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "SysABP",
+    "Value": "153"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "Urine",
+    "Value": "520"
+  },
+  {
+    "Time": "06:17",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "DiasABP",
+    "Value": "65"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "HR",
+    "Value": "117"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "MAP",
+    "Value": "89"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "SysABP",
+    "Value": "144"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "Temp",
+    "Value": "37.3"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "Urine",
+    "Value": "300"
+  },
+  {
+    "Time": "06:47",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "07:02",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "07:02",
+    "Parameter": "HR",
+    "Value": "115"
+  },
+  {
+    "Time": "07:02",
+    "Parameter": "MAP",
+    "Value": "78"
+  },
+  {
+    "Time": "07:02",
+    "Parameter": "SysABP",
+    "Value": "111"
+  },
+  {
+    "Time": "07:02",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "07:03",
+    "Parameter": "pH",
+    "Value": "7.27"
+  },
+  {
+    "Time": "07:03",
+    "Parameter": "Lactate",
+    "Value": "0.9"
+  },
+  {
+    "Time": "07:03",
+    "Parameter": "PaCO2",
+    "Value": "35"
+  },
+  {
+    "Time": "07:03",
+    "Parameter": "PaO2",
+    "Value": "89"
+  },
+  {
+    "Time": "07:17",
+    "Parameter": "DiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "07:17",
+    "Parameter": "HR",
+    "Value": "113"
+  },
+  {
+    "Time": "07:17",
+    "Parameter": "MAP",
+    "Value": "80"
+  },
+  {
+    "Time": "07:17",
+    "Parameter": "SysABP",
+    "Value": "115"
+  },
+  {
+    "Time": "07:17",
+    "Parameter": "Weight",
+    "Value": "70"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "DiasABP",
+    "Value": "54"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "FiO2",
+    "Value": "1"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "HR",
+    "Value": "113"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "MAP",
+    "Value": "73"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "SysABP",
+    "Value": "111"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "Temp",
+    "Value": "37.6"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "Urine",
+    "Value": "140"
+  },
+  {
+    "Time": "07:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "08:17",
+    "Parameter": "DiasABP",
+    "Value": "54"
+  },
+  {
+    "Time": "08:17",
+    "Parameter": "HR",
+    "Value": "116"
+  },
+  {
+    "Time": "08:17",
+    "Parameter": "MAP",
+    "Value": "69"
+  },
+  {
+    "Time": "08:17",
+    "Parameter": "SysABP",
+    "Value": "99"
+  },
+  {
+    "Time": "08:17",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "08:32",
+    "Parameter": "DiasABP",
+    "Value": "54"
+  },
+  {
+    "Time": "08:32",
+    "Parameter": "HR",
+    "Value": "119"
+  },
+  {
+    "Time": "08:32",
+    "Parameter": "MAP",
+    "Value": "68"
+  },
+  {
+    "Time": "08:32",
+    "Parameter": "SysABP",
+    "Value": "96"
+  },
+  {
+    "Time": "08:32",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "DiasABP",
+    "Value": "53"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "HR",
+    "Value": "111"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "MAP",
+    "Value": "83"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "SysABP",
+    "Value": "99"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "Temp",
+    "Value": "37.9"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "Urine",
+    "Value": "0"
+  },
+  {
+    "Time": "08:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "09:02",
+    "Parameter": "DiasABP",
+    "Value": "55"
+  },
+  {
+    "Time": "09:02",
+    "Parameter": "HR",
+    "Value": "105"
+  },
+  {
+    "Time": "09:02",
+    "Parameter": "MAP",
+    "Value": "73"
+  },
+  {
+    "Time": "09:02",
+    "Parameter": "SysABP",
+    "Value": "114"
+  },
+  {
+    "Time": "09:02",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "09:17",
+    "Parameter": "DiasABP",
+    "Value": "55"
+  },
+  {
+    "Time": "09:17",
+    "Parameter": "HR",
+    "Value": "108"
+  },
+  {
+    "Time": "09:17",
+    "Parameter": "MAP",
+    "Value": "73"
+  },
+  {
+    "Time": "09:17",
+    "Parameter": "SysABP",
+    "Value": "114"
+  },
+  {
+    "Time": "09:17",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "pH",
+    "Value": "7.25"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "Lactate",
+    "Value": "1.7"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "PaCO2",
+    "Value": "58"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "PaO2",
+    "Value": "140"
+  },
+  {
+    "Time": "09:32",
+    "Parameter": "DiasABP",
+    "Value": "53"
+  },
+  {
+    "Time": "09:32",
+    "Parameter": "HR",
+    "Value": "111"
+  },
+  {
+    "Time": "09:32",
+    "Parameter": "MAP",
+    "Value": "72"
+  },
+  {
+    "Time": "09:32",
+    "Parameter": "SysABP",
+    "Value": "111"
+  },
+  {
+    "Time": "09:32",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "DiasABP",
+    "Value": "59"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "FiO2",
+    "Value": "0.9"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "HR",
+    "Value": "112"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "MAP",
+    "Value": "78"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "SysABP",
+    "Value": "114"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "Temp",
+    "Value": "37.8"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "09:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "BUN",
+    "Value": "12"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "Creatinine",
+    "Value": "0.8"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "Glucose",
+    "Value": "106"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "HCO3",
+    "Value": "21"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "Mg",
+    "Value": "1.3"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "K",
+    "Value": "5.6"
+  },
+  {
+    "Time": "10:03",
+    "Parameter": "Na",
+    "Value": "138"
+  },
+  {
+    "Time": "10:17",
+    "Parameter": "DiasABP",
+    "Value": "47"
+  },
+  {
+    "Time": "10:17",
+    "Parameter": "HR",
+    "Value": "109"
+  },
+  {
+    "Time": "10:17",
+    "Parameter": "MAP",
+    "Value": "64"
+  },
+  {
+    "Time": "10:17",
+    "Parameter": "SysABP",
+    "Value": "97"
+  },
+  {
+    "Time": "10:17",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "10:18",
+    "Parameter": "pH",
+    "Value": "7.32"
+  },
+  {
+    "Time": "10:18",
+    "Parameter": "PaCO2",
+    "Value": "43"
+  },
+  {
+    "Time": "10:18",
+    "Parameter": "PaO2",
+    "Value": "83"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "HCT",
+    "Value": "33.2"
+  },
+  {
+    "Time": "10:32",
+    "Parameter": "DiasABP",
+    "Value": "52"
+  },
+  {
+    "Time": "10:32",
+    "Parameter": "HR",
+    "Value": "107"
+  },
+  {
+    "Time": "10:32",
+    "Parameter": "MAP",
+    "Value": "70"
+  },
+  {
+    "Time": "10:32",
+    "Parameter": "SysABP",
+    "Value": "105"
+  },
+  {
+    "Time": "10:32",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "DiasABP",
+    "Value": "55"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "HR",
+    "Value": "103"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "MAP",
+    "Value": "71"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "SysABP",
+    "Value": "104"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "Temp",
+    "Value": "38"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "Urine",
+    "Value": "240"
+  },
+  {
+    "Time": "10:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "11:02",
+    "Parameter": "DiasABP",
+    "Value": "53"
+  },
+  {
+    "Time": "11:02",
+    "Parameter": "HR",
+    "Value": "106"
+  },
+  {
+    "Time": "11:02",
+    "Parameter": "MAP",
+    "Value": "70"
+  },
+  {
+    "Time": "11:02",
+    "Parameter": "SysABP",
+    "Value": "105"
+  },
+  {
+    "Time": "11:02",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "11:17",
+    "Parameter": "DiasABP",
+    "Value": "73"
+  },
+  {
+    "Time": "11:17",
+    "Parameter": "HR",
+    "Value": "98"
+  },
+  {
+    "Time": "11:17",
+    "Parameter": "MAP",
+    "Value": "90"
+  },
+  {
+    "Time": "11:17",
+    "Parameter": "SysABP",
+    "Value": "129"
+  },
+  {
+    "Time": "11:17",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "FiO2",
+    "Value": "0.9"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "HR",
+    "Value": "98"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "MAP",
+    "Value": "82"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "SysABP",
+    "Value": "115"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "Temp",
+    "Value": "38.2"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "11:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "DiasABP",
+    "Value": "77"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "HR",
+    "Value": "88"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "MAP",
+    "Value": "93"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "SysABP",
+    "Value": "125"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "Temp",
+    "Value": "38.1"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "Urine",
+    "Value": "120"
+  },
+  {
+    "Time": "12:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "13:45",
+    "Parameter": "Na",
+    "Value": "139"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "DiasABP",
+    "Value": "68"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "HR",
+    "Value": "94"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "MAP",
+    "Value": "155"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "SysABP",
+    "Value": "125"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "Temp",
+    "Value": "37.8"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "Urine",
+    "Value": "130"
+  },
+  {
+    "Time": "13:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "13:53",
+    "Parameter": "pH",
+    "Value": "7.36"
+  },
+  {
+    "Time": "13:53",
+    "Parameter": "Lactate",
+    "Value": "3.2"
+  },
+  {
+    "Time": "13:53",
+    "Parameter": "PaCO2",
+    "Value": "42"
+  },
+  {
+    "Time": "13:53",
+    "Parameter": "PaO2",
+    "Value": "108"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "DiasABP",
+    "Value": "65"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "MAP",
+    "Value": "81"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "SysABP",
+    "Value": "114"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "Temp",
+    "Value": "37.7"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "14:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "15:15",
+    "Parameter": "HCT",
+    "Value": "33.8"
+  },
+  {
+    "Time": "15:15",
+    "Parameter": "Platelets",
+    "Value": "96"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "DiasABP",
+    "Value": "58"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "FiO2",
+    "Value": "0.9"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "HR",
+    "Value": "84"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "MAP",
+    "Value": "74"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "NIDiasABP",
+    "Value": "54"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "NIMAP",
+    "Value": "76"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "NISysABP",
+    "Value": "114"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "SysABP",
+    "Value": "105"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "Temp",
+    "Value": "37"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "Urine",
+    "Value": "220"
+  },
+  {
+    "Time": "15:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "16:30",
+    "Parameter": "pH",
+    "Value": "7.36"
+  },
+  {
+    "Time": "16:30",
+    "Parameter": "Lactate",
+    "Value": "3.7"
+  },
+  {
+    "Time": "16:30",
+    "Parameter": "PaCO2",
+    "Value": "39"
+  },
+  {
+    "Time": "16:30",
+    "Parameter": "PaO2",
+    "Value": "146"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "DiasABP",
+    "Value": "59"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "HR",
+    "Value": "82"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "MAP",
+    "Value": "75"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "SysABP",
+    "Value": "104"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "Temp",
+    "Value": "37.6"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "Urine",
+    "Value": "260"
+  },
+  {
+    "Time": "16:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "16:52",
+    "Parameter": "FiO2",
+    "Value": "0.8"
+  },
+  {
+    "Time": "16:52",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "DiasABP",
+    "Value": "67"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "HR",
+    "Value": "74"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "MAP",
+    "Value": "84"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "SysABP",
+    "Value": "115"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "Temp",
+    "Value": "37.2"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "Urine",
+    "Value": "210"
+  },
+  {
+    "Time": "17:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "BUN",
+    "Value": "11"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "Creatinine",
+    "Value": "0.8"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "Glucose",
+    "Value": "123"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "HCO3",
+    "Value": "21"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "Mg",
+    "Value": "2.2"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "K",
+    "Value": "4.4"
+  },
+  {
+    "Time": "18:15",
+    "Parameter": "Na",
+    "Value": "136"
+  },
+  {
+    "Time": "18:28",
+    "Parameter": "pH",
+    "Value": "7.38"
+  },
+  {
+    "Time": "18:28",
+    "Parameter": "Lactate",
+    "Value": "2.7"
+  },
+  {
+    "Time": "18:28",
+    "Parameter": "PaCO2",
+    "Value": "39"
+  },
+  {
+    "Time": "18:28",
+    "Parameter": "PaO2",
+    "Value": "118"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "DiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "HR",
+    "Value": "77"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "MAP",
+    "Value": "79"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "SysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "Temp",
+    "Value": "37.3"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "Urine",
+    "Value": "250"
+  },
+  {
+    "Time": "18:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "18:57",
+    "Parameter": "FiO2",
+    "Value": "0.7"
+  },
+  {
+    "Time": "18:57",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "DiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "HR",
+    "Value": "74"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "MAP",
+    "Value": "81"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "SysABP",
+    "Value": "113"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "Temp",
+    "Value": "37.4"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "Urine",
+    "Value": "380"
+  },
+  {
+    "Time": "19:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "DiasABP",
+    "Value": "69"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "FiO2",
+    "Value": "0.7"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "HR",
+    "Value": "76"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "MAP",
+    "Value": "87"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "SysABP",
+    "Value": "123"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "Temp",
+    "Value": "37.2"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "Urine",
+    "Value": "160"
+  },
+  {
+    "Time": "20:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "20:49",
+    "Parameter": "pH",
+    "Value": "7.4"
+  },
+  {
+    "Time": "20:49",
+    "Parameter": "Lactate",
+    "Value": "2.7"
+  },
+  {
+    "Time": "20:49",
+    "Parameter": "PaCO2",
+    "Value": "34"
+  },
+  {
+    "Time": "20:49",
+    "Parameter": "PaO2",
+    "Value": "100"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "DiasABP",
+    "Value": "69"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "HR",
+    "Value": "77"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "MAP",
+    "Value": "88"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "SysABP",
+    "Value": "126"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "Temp",
+    "Value": "37.3"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "Urine",
+    "Value": "120"
+  },
+  {
+    "Time": "21:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "21:53",
+    "Parameter": "HCT",
+    "Value": "34.6"
+  },
+  {
+    "Time": "22:43",
+    "Parameter": "pH",
+    "Value": "7.39"
+  },
+  {
+    "Time": "22:43",
+    "Parameter": "Lactate",
+    "Value": "2.1"
+  },
+  {
+    "Time": "22:43",
+    "Parameter": "PaCO2",
+    "Value": "37"
+  },
+  {
+    "Time": "22:43",
+    "Parameter": "PaO2",
+    "Value": "123"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "DiasABP",
+    "Value": "60"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "HR",
+    "Value": "74"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "MAP",
+    "Value": "77"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "SysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "Temp",
+    "Value": "37.1"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "Urine",
+    "Value": "350"
+  },
+  {
+    "Time": "22:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "23:17",
+    "Parameter": "FiO2",
+    "Value": "0.7"
+  },
+  {
+    "Time": "23:17",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "DiasABP",
+    "Value": "59"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "HR",
+    "Value": "78"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "MAP",
+    "Value": "76"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "NIDiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "NIMAP",
+    "Value": "77"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "NISysABP",
+    "Value": "116"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "SysABP",
+    "Value": "108"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "Temp",
+    "Value": "37.1"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "Urine",
+    "Value": "360"
+  },
+  {
+    "Time": "23:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "24:17",
+    "Parameter": "FiO2",
+    "Value": "0.7"
+  },
+  {
+    "Time": "24:17",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "24:23",
+    "Parameter": "pH",
+    "Value": "7.36"
+  },
+  {
+    "Time": "24:23",
+    "Parameter": "Lactate",
+    "Value": "2"
+  },
+  {
+    "Time": "24:23",
+    "Parameter": "PaCO2",
+    "Value": "44"
+  },
+  {
+    "Time": "24:23",
+    "Parameter": "PaO2",
+    "Value": "112"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "DiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "FiO2",
+    "Value": "0.7"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "HR",
+    "Value": "76"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "MAP",
+    "Value": "82"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "SysABP",
+    "Value": "121"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "Temp",
+    "Value": "36.9"
+  },
+  {
+    "Time": "24:47",
+    "Parameter": "Urine",
+    "Value": "400"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "Albumin",
+    "Value": "2.4"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "BUN",
+    "Value": "10"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "Creatinine",
+    "Value": "0.8"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "Glucose",
+    "Value": "123"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "HCO3",
+    "Value": "26"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "HCT",
+    "Value": "35.3"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "Mg",
+    "Value": "2.2"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "Platelets",
+    "Value": "95"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "K",
+    "Value": "4.3"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "Na",
+    "Value": "139"
+  },
+  {
+    "Time": "25:17",
+    "Parameter": "WBC",
+    "Value": "14.8"
+  },
+  {
+    "Time": "25:30",
+    "Parameter": "pH",
+    "Value": "7.33"
+  },
+  {
+    "Time": "25:30",
+    "Parameter": "Lactate",
+    "Value": "1.9"
+  },
+  {
+    "Time": "25:30",
+    "Parameter": "PaCO2",
+    "Value": "47"
+  },
+  {
+    "Time": "25:30",
+    "Parameter": "PaO2",
+    "Value": "104"
+  },
+  {
+    "Time": "25:32",
+    "Parameter": "FiO2",
+    "Value": "0.7"
+  },
+  {
+    "Time": "25:32",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "DiasABP",
+    "Value": "56"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "HR",
+    "Value": "75"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "MAP",
+    "Value": "74"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "SysABP",
+    "Value": "105"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "Temp",
+    "Value": "36.9"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "Urine",
+    "Value": "240"
+  },
+  {
+    "Time": "25:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "26:45",
+    "Parameter": "pH",
+    "Value": "7.38"
+  },
+  {
+    "Time": "26:45",
+    "Parameter": "Lactate",
+    "Value": "1.7"
+  },
+  {
+    "Time": "26:45",
+    "Parameter": "PaCO2",
+    "Value": "42"
+  },
+  {
+    "Time": "26:45",
+    "Parameter": "PaO2",
+    "Value": "116"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "DiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "HR",
+    "Value": "70"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "MAP",
+    "Value": "79"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "SysABP",
+    "Value": "111"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "Temp",
+    "Value": "36.9"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "Urine",
+    "Value": "280"
+  },
+  {
+    "Time": "26:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "27:40",
+    "Parameter": "FiO2",
+    "Value": "0.6"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "DiasABP",
+    "Value": "59"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "HR",
+    "Value": "72"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "MAP",
+    "Value": "77"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "NIDiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "NIMAP",
+    "Value": "75"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "NISysABP",
+    "Value": "113"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "SysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "Temp",
+    "Value": "37"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "Urine",
+    "Value": "380"
+  },
+  {
+    "Time": "27:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "28:16",
+    "Parameter": "HCT",
+    "Value": "35"
+  },
+  {
+    "Time": "28:45",
+    "Parameter": "pH",
+    "Value": "7.39"
+  },
+  {
+    "Time": "28:45",
+    "Parameter": "Lactate",
+    "Value": "1.7"
+  },
+  {
+    "Time": "28:45",
+    "Parameter": "PaCO2",
+    "Value": "42"
+  },
+  {
+    "Time": "28:45",
+    "Parameter": "PaO2",
+    "Value": "86"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "DiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "FiO2",
+    "Value": "0.6"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "HR",
+    "Value": "73"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "MAP",
+    "Value": "75"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "SysABP",
+    "Value": "111"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "Temp",
+    "Value": "37.2"
+  },
+  {
+    "Time": "28:47",
+    "Parameter": "Urine",
+    "Value": "130"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "DiasABP",
+    "Value": "58"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "HR",
+    "Value": "77"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "MAP",
+    "Value": "75"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "SysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "Temp",
+    "Value": "37.4"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "Urine",
+    "Value": "260"
+  },
+  {
+    "Time": "29:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "DiasABP",
+    "Value": "64"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "HR",
+    "Value": "78"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "MAP",
+    "Value": "85"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "SysABP",
+    "Value": "127"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "Temp",
+    "Value": "37.7"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "Urine",
+    "Value": "140"
+  },
+  {
+    "Time": "30:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "31:04",
+    "Parameter": "Albumin",
+    "Value": "2.5"
+  },
+  {
+    "Time": "31:04",
+    "Parameter": "HCT",
+    "Value": "35.2"
+  },
+  {
+    "Time": "31:04",
+    "Parameter": "Na",
+    "Value": "138"
+  },
+  {
+    "Time": "31:20",
+    "Parameter": "pH",
+    "Value": "7.41"
+  },
+  {
+    "Time": "31:20",
+    "Parameter": "Lactate",
+    "Value": "1.7"
+  },
+  {
+    "Time": "31:20",
+    "Parameter": "PaCO2",
+    "Value": "46"
+  },
+  {
+    "Time": "31:20",
+    "Parameter": "PaO2",
+    "Value": "78"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "FiO2",
+    "Value": "0.6"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "HR",
+    "Value": "81"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "MAP",
+    "Value": "81"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "SysABP",
+    "Value": "127"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "Temp",
+    "Value": "37.7"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "Urine",
+    "Value": "120"
+  },
+  {
+    "Time": "31:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "DiasABP",
+    "Value": "58"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "HR",
+    "Value": "78"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "MAP",
+    "Value": "75"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "SysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "Temp",
+    "Value": "37.8"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "32:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "33:39",
+    "Parameter": "pH",
+    "Value": "7.4"
+  },
+  {
+    "Time": "33:39",
+    "Parameter": "Lactate",
+    "Value": "1.7"
+  },
+  {
+    "Time": "33:39",
+    "Parameter": "PaCO2",
+    "Value": "43"
+  },
+  {
+    "Time": "33:39",
+    "Parameter": "PaO2",
+    "Value": "102"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "HR",
+    "Value": "81"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "MAP",
+    "Value": "81"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "SysABP",
+    "Value": "120"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "Temp",
+    "Value": "37.7"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "Urine",
+    "Value": "180"
+  },
+  {
+    "Time": "33:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "34:15",
+    "Parameter": "FiO2",
+    "Value": "0.5"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "DiasABP",
+    "Value": "58"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "HR",
+    "Value": "83"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "MAP",
+    "Value": "76"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "SysABP",
+    "Value": "117"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "Temp",
+    "Value": "37.8"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "Urine",
+    "Value": "160"
+  },
+  {
+    "Time": "34:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "34:50",
+    "Parameter": "pH",
+    "Value": "7.39"
+  },
+  {
+    "Time": "34:50",
+    "Parameter": "Lactate",
+    "Value": "1.7"
+  },
+  {
+    "Time": "34:50",
+    "Parameter": "PaCO2",
+    "Value": "43"
+  },
+  {
+    "Time": "34:50",
+    "Parameter": "PaO2",
+    "Value": "71"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "DiasABP",
+    "Value": "68"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "HR",
+    "Value": "88"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "MAP",
+    "Value": "85"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "SysABP",
+    "Value": "129"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "Temp",
+    "Value": "38"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "35:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "36:07",
+    "Parameter": "FiO2",
+    "Value": "0.5"
+  },
+  {
+    "Time": "36:07",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "DiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "HR",
+    "Value": "93"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "MAP",
+    "Value": "77"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "SysABP",
+    "Value": "106"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "Temp",
+    "Value": "38.1"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "Urine",
+    "Value": "180"
+  },
+  {
+    "Time": "36:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "37:02",
+    "Parameter": "HCT",
+    "Value": "33.8"
+  },
+  {
+    "Time": "37:02",
+    "Parameter": "Na",
+    "Value": "138"
+  },
+  {
+    "Time": "37:12",
+    "Parameter": "pH",
+    "Value": "7.4"
+  },
+  {
+    "Time": "37:12",
+    "Parameter": "Lactate",
+    "Value": "1.6"
+  },
+  {
+    "Time": "37:12",
+    "Parameter": "PaCO2",
+    "Value": "43"
+  },
+  {
+    "Time": "37:12",
+    "Parameter": "PaO2",
+    "Value": "68"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "DiasABP",
+    "Value": "59"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "HR",
+    "Value": "90"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "MAP",
+    "Value": "75"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "SysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "Temp",
+    "Value": "38.2"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "Urine",
+    "Value": "140"
+  },
+  {
+    "Time": "37:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "MAP",
+    "Value": "79"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "SysABP",
+    "Value": "116"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "Temp",
+    "Value": "38.1"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "Urine",
+    "Value": "300"
+  },
+  {
+    "Time": "38:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "DiasABP",
+    "Value": "55"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "FiO2",
+    "Value": "0.5"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "HR",
+    "Value": "89"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "MAP",
+    "Value": "70"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "SysABP",
+    "Value": "100"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "Temp",
+    "Value": "38.1"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "39:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "40:47",
+    "Parameter": "DiasABP",
+    "Value": "66"
+  },
+  {
+    "Time": "40:47",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "40:47",
+    "Parameter": "MAP",
+    "Value": "81"
+  },
+  {
+    "Time": "40:47",
+    "Parameter": "SysABP",
+    "Value": "115"
+  },
+  {
+    "Time": "40:47",
+    "Parameter": "Urine",
+    "Value": "300"
+  },
+  {
+    "Time": "40:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "DiasABP",
+    "Value": "72"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "HR",
+    "Value": "89"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "MAP",
+    "Value": "88"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "SysABP",
+    "Value": "123"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "Temp",
+    "Value": "38"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "Urine",
+    "Value": "270"
+  },
+  {
+    "Time": "41:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "42:07",
+    "Parameter": "HCT",
+    "Value": "35.3"
+  },
+  {
+    "Time": "42:26",
+    "Parameter": "pH",
+    "Value": "7.39"
+  },
+  {
+    "Time": "42:26",
+    "Parameter": "Lactate",
+    "Value": "2"
+  },
+  {
+    "Time": "42:26",
+    "Parameter": "PaCO2",
+    "Value": "47"
+  },
+  {
+    "Time": "42:26",
+    "Parameter": "PaO2",
+    "Value": "76"
+  },
+  {
+    "Time": "42:47",
+    "Parameter": "DiasABP",
+    "Value": "74"
+  },
+  {
+    "Time": "42:47",
+    "Parameter": "HR",
+    "Value": "86"
+  },
+  {
+    "Time": "42:47",
+    "Parameter": "MAP",
+    "Value": "91"
+  },
+  {
+    "Time": "42:47",
+    "Parameter": "SysABP",
+    "Value": "128"
+  },
+  {
+    "Time": "42:47",
+    "Parameter": "Urine",
+    "Value": "380"
+  },
+  {
+    "Time": "42:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "DiasABP",
+    "Value": "70"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "FiO2",
+    "Value": "0.5"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "HR",
+    "Value": "88"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "MAP",
+    "Value": "85"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "SysABP",
+    "Value": "119"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "Temp",
+    "Value": "38.1"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "Urine",
+    "Value": "220"
+  },
+  {
+    "Time": "43:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "44:47",
+    "Parameter": "DiasABP",
+    "Value": "67"
+  },
+  {
+    "Time": "44:47",
+    "Parameter": "HR",
+    "Value": "91"
+  },
+  {
+    "Time": "44:47",
+    "Parameter": "MAP",
+    "Value": "83"
+  },
+  {
+    "Time": "44:47",
+    "Parameter": "SysABP",
+    "Value": "120"
+  },
+  {
+    "Time": "44:47",
+    "Parameter": "Urine",
+    "Value": "200"
+  },
+  {
+    "Time": "44:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "DiasABP",
+    "Value": "67"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "HR",
+    "Value": "90"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "MAP",
+    "Value": "82"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "SysABP",
+    "Value": "117"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "Temp",
+    "Value": "38"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "Urine",
+    "Value": "150"
+  },
+  {
+    "Time": "45:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "Albumin",
+    "Value": "2.4"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "BUN",
+    "Value": "8"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "Creatinine",
+    "Value": "0.9"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "Glucose",
+    "Value": "138"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "HCO3",
+    "Value": "25"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "HCT",
+    "Value": "32.4"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "Mg",
+    "Value": "1.8"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "Platelets",
+    "Value": "89"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "K",
+    "Value": "4.3"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "Na",
+    "Value": "137"
+  },
+  {
+    "Time": "45:53",
+    "Parameter": "WBC",
+    "Value": "14.8"
+  },
+  {
+    "Time": "46:47",
+    "Parameter": "DiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "46:47",
+    "Parameter": "HR",
+    "Value": "93"
+  },
+  {
+    "Time": "46:47",
+    "Parameter": "MAP",
+    "Value": "79"
+  },
+  {
+    "Time": "46:47",
+    "Parameter": "SysABP",
+    "Value": "119"
+  },
+  {
+    "Time": "46:47",
+    "Parameter": "Urine",
+    "Value": "280"
+  },
+  {
+    "Time": "46:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "DiasABP",
+    "Value": "66"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "FiO2",
+    "Value": "0.5"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "GCS",
+    "Value": "3"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "MAP",
+    "Value": "81"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "MechVent",
+    "Value": "1"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "SysABP",
+    "Value": "119"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "Temp",
+    "Value": "37.8"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "Urine",
+    "Value": "250"
+  },
+  {
+    "Time": "47:47",
+    "Parameter": "Weight",
+    "Value": "0.6"
+  }
+]

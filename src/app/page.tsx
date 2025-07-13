@@ -220,26 +220,8 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
   const scores = showResults ? calculateScores() : null;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-rose-50 via-purple-50 to-green-50">
-      <nav className="bg-white shadow p-5 flex justify-between items-center sticky top-0 z-50 h-25">
-        <div className="flex items-center gap-3 text-purple-700 font-extrabold text-xl cursor-pointer hover:text-green-600 transition">
-          <Image
-            src={logo}
-            alt="Logo"
-            width={100}
-            height={150}
-            className="rounded-full"
-          />
-        </div>
-        <div className="space-x-6">
-          <Link
-            href="#about"
-            className="text-purple-700 border-2 border-purple-400 px-5 py-2 rounded-full font-semibold shadow-sm hover:bg-purple-100 hover:text-purple-900 hover:shadow-md transition duration-300 ease-in-out transform hover:scale-105"
-          >
-            About
-          </Link>
-        </div>
-      </nav>
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white-50 to-blue-50">
+     
 
       <main className="p-8 max-w-6xl mx-auto">
         <div>
@@ -256,8 +238,8 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
               <div className="flex justify-center ">
                 <button
                   type="submit"
-                  className="bg-purple-600 text-white px-14 py-3 rounded-3xl shadow-lg
-                                hover:bg-purple-700 hover:shadow-xl transition duration-300 font-bold text-xl"
+                  className="bg-blue-600 text-white px-14 py-3 rounded-3xl shadow-lg
+                                hover:bg-blue-700 hover:shadow-xl transition duration-300 font-bold text-xl"
                 >
                   Submit
                 </button>
@@ -285,16 +267,17 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
 
         <div className="text-center mt-10">
           <button
-            className="bg-green-400 text-white px-12 py-3 rounded-3xl shadow-lg
-              hover:bg-green-500 hover:shadow-xl transition duration-300 text-xl font-semibold"
+           className="text-black bg-blue-200 border border-blue-900 px-12 py-3 rounded-3xl shadow-lg
+      hover:bg-blue-300 hover:border-blue-950 hover:shadow-xl transition duration-300 text-xl font-semibold"
+  
           >
             Print PDF
           </button>
         </div>
 
-        <section id="about">
+        {/* <section id="about">
           <About />
-        </section>
+        </section> */}
       </main>
     </div>
   );

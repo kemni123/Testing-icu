@@ -1,0 +1,132 @@
+[
+  {
+    "recordID": "134543",
+    "heartRate": 79,
+    "bloodPressure": {
+      "systolic": 134,
+      "diastolic": 63,
+      "map": 86.67
+    },
+    "respiratoryRate": 19,
+    "bun": 23,
+    "gcs": 15,
+    "temperature": 36.3
+  },
+  {
+    "recordID": "132547",
+    "heartRate": 75,
+    "bloodPressure": {
+      "systolic": 122,
+      "diastolic": 63,
+      "map": 82.67
+    },
+    "respiratoryRate": null,
+    "bun": 15,
+    "gcs": 7,
+    "temperature": null
+  },
+  {
+    "recordID": "132554",
+    "heartRate": 127,
+    "bloodPressure": {
+      "systolic": 138,
+      "diastolic": 71,
+      "map": 93.33
+    },
+    "respiratoryRate": 44,
+    "bun": null,
+    "gcs": 15,
+    "temperature": 37.3
+  },
+  {
+    "recordID": "132568",
+    "heartRate": 88,
+    "bloodPressure": {
+      "systolic": 187,
+      "diastolic": 88,
+      "map": 121
+    },
+    "respiratoryRate": 14,
+    "bun": null,
+    "gcs": 15,
+    "temperature": 36.3
+  },
+  {
+    "recordID": "132567",
+    "heartRate": 84,
+    "bloodPressure": {
+      "systolic": 115,
+      "diastolic": 60,
+      "map": 82
+    },
+    "respiratoryRate": null,
+    "bun": null,
+    "gcs": null,
+    "temperature": 35.5
+  },
+  {
+    "recordID": "132551",
+    "heartRate": 111,
+    "bloodPressure": {
+      "systolic": 103,
+      "diastolic": 50,
+      "map": 83
+    },
+    "respiratoryRate": null,
+    "bun": 81,
+    "gcs": 15,
+    "temperature": 38.0
+  },
+  {
+    "recordID": "132543",
+    "heartRate": 79,
+    "bloodPressure": {
+      "systolic": 134,
+      "diastolic": 63,
+      "map": 86.67
+    },
+    "respiratoryRate": 19,
+    "bun": 23,
+    "gcs": 15,
+    "temperature": 36.3
+  },
+  {
+    "recordID": "132555",
+    "heartRate": 67,
+    "bloodPressure": {
+      "systolic": 98,
+      "diastolic": 51,
+      "map": 67
+    },
+    "respiratoryRate": null,
+    "bun": null,
+    "gcs": null,
+    "temperature": 34.8
+  },
+  {
+    "recordID": "132539",
+    "heartRate": 73,
+    "bloodPressure": {
+      "systolic": 147,
+      "diastolic": 65,
+      "map": 92.33
+    },
+    "respiratoryRate": 19,
+    "bun": null,
+    "gcs": 15,
+    "temperature": 35.1
+  },
+  {
+    "recordID": "132570",
+    "heartRate": 70,
+    "bloodPressure": {
+      "systolic": 150,
+      "diastolic": 61,
+      "map": 85
+    },
+    "respiratoryRate": 18,
+    "bun": null,
+    "gcs": 15,
+    "temperature": 36.6
+  }
+]

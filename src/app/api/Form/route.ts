@@ -1,6 +1,4 @@
 
-
-
 import { NextResponse } from "next/server";
 import connect from "@/utils/db";
 import Patient from "@/models/Patient";

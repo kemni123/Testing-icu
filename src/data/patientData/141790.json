@@ -1,0 +1,1572 @@
+[
+  {
+    "Time": "Time",
+    "Parameter": "Parameter",
+    "Value": "Value"
+  },
+  {
+    "Time": "Time",
+    "Parameter": "Parameter",
+    "Value": "Value"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "RecordID",
+    "Value": "141790"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Age",
+    "Value": "83"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Gender",
+    "Value": "0"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Height",
+    "Value": "-1"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "ICUType",
+    "Value": "3"
+  },
+  {
+    "Time": "00:00",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "00:18",
+    "Parameter": "Lactate",
+    "Value": "1.2"
+  },
+  {
+    "Time": "00:51",
+    "Parameter": "Urine",
+    "Value": "275"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "NIDiasABP",
+    "Value": "50"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "NIMAP",
+    "Value": "62.67"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "NISysABP",
+    "Value": "88"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "RespRate",
+    "Value": "25"
+  },
+  {
+    "Time": "01:06",
+    "Parameter": "Temp",
+    "Value": "35.8"
+  },
+  {
+    "Time": "01:21",
+    "Parameter": "HR",
+    "Value": "86"
+  },
+  {
+    "Time": "01:21",
+    "Parameter": "NIDiasABP",
+    "Value": "51"
+  },
+  {
+    "Time": "01:21",
+    "Parameter": "NIMAP",
+    "Value": "63"
+  },
+  {
+    "Time": "01:21",
+    "Parameter": "NISysABP",
+    "Value": "87"
+  },
+  {
+    "Time": "01:21",
+    "Parameter": "RespRate",
+    "Value": "20"
+  },
+  {
+    "Time": "02:21",
+    "Parameter": "HR",
+    "Value": "83"
+  },
+  {
+    "Time": "02:21",
+    "Parameter": "NIDiasABP",
+    "Value": "48"
+  },
+  {
+    "Time": "02:21",
+    "Parameter": "NIMAP",
+    "Value": "63.33"
+  },
+  {
+    "Time": "02:21",
+    "Parameter": "NISysABP",
+    "Value": "94"
+  },
+  {
+    "Time": "02:21",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "03:21",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "03:21",
+    "Parameter": "NIDiasABP",
+    "Value": "47"
+  },
+  {
+    "Time": "03:21",
+    "Parameter": "NIMAP",
+    "Value": "62.67"
+  },
+  {
+    "Time": "03:21",
+    "Parameter": "NISysABP",
+    "Value": "94"
+  },
+  {
+    "Time": "03:21",
+    "Parameter": "RespRate",
+    "Value": "20"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "NIDiasABP",
+    "Value": "50"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "NIMAP",
+    "Value": "64.67"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "NISysABP",
+    "Value": "94"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "RespRate",
+    "Value": "26"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "Temp",
+    "Value": "36.6"
+  },
+  {
+    "Time": "04:21",
+    "Parameter": "Urine",
+    "Value": "475"
+  },
+  {
+    "Time": "05:21",
+    "Parameter": "HR",
+    "Value": "81"
+  },
+  {
+    "Time": "05:21",
+    "Parameter": "NIDiasABP",
+    "Value": "54"
+  },
+  {
+    "Time": "05:21",
+    "Parameter": "NIMAP",
+    "Value": "65.67"
+  },
+  {
+    "Time": "05:21",
+    "Parameter": "NISysABP",
+    "Value": "89"
+  },
+  {
+    "Time": "05:21",
+    "Parameter": "RespRate",
+    "Value": "24"
+  },
+  {
+    "Time": "05:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "06:21",
+    "Parameter": "HR",
+    "Value": "84"
+  },
+  {
+    "Time": "06:21",
+    "Parameter": "NIDiasABP",
+    "Value": "46"
+  },
+  {
+    "Time": "06:21",
+    "Parameter": "NIMAP",
+    "Value": "61.67"
+  },
+  {
+    "Time": "06:21",
+    "Parameter": "NISysABP",
+    "Value": "93"
+  },
+  {
+    "Time": "06:21",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "06:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "HR",
+    "Value": "81"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "NIDiasABP",
+    "Value": "50"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "NIMAP",
+    "Value": "66.33"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "NISysABP",
+    "Value": "99"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "RespRate",
+    "Value": "24"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "Temp",
+    "Value": "36.4"
+  },
+  {
+    "Time": "07:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "08:21",
+    "Parameter": "HR",
+    "Value": "80"
+  },
+  {
+    "Time": "08:21",
+    "Parameter": "NIDiasABP",
+    "Value": "46"
+  },
+  {
+    "Time": "08:21",
+    "Parameter": "NIMAP",
+    "Value": "64.67"
+  },
+  {
+    "Time": "08:21",
+    "Parameter": "NISysABP",
+    "Value": "102"
+  },
+  {
+    "Time": "08:21",
+    "Parameter": "RespRate",
+    "Value": "20"
+  },
+  {
+    "Time": "08:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "BUN",
+    "Value": "38"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "Creatinine",
+    "Value": "0.8"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "Glucose",
+    "Value": "186"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "HCO3",
+    "Value": "29"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "HCT",
+    "Value": "24"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "Mg",
+    "Value": "2.1"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "Platelets",
+    "Value": "293"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "K",
+    "Value": "4.4"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "Na",
+    "Value": "133"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "TroponinT",
+    "Value": "0.11"
+  },
+  {
+    "Time": "08:33",
+    "Parameter": "WBC",
+    "Value": "3.5"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "HR",
+    "Value": "80"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "NIDiasABP",
+    "Value": "50"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "NIMAP",
+    "Value": "67.33"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "NISysABP",
+    "Value": "102"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "RespRate",
+    "Value": "19"
+  },
+  {
+    "Time": "09:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "HR",
+    "Value": "82"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "NIDiasABP",
+    "Value": "47"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "NIMAP",
+    "Value": "63.33"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "NISysABP",
+    "Value": "96"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "Temp",
+    "Value": "36.4"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "Urine",
+    "Value": "250"
+  },
+  {
+    "Time": "10:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "12:21",
+    "Parameter": "HR",
+    "Value": "88"
+  },
+  {
+    "Time": "12:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "12:51",
+    "Parameter": "NIDiasABP",
+    "Value": "60"
+  },
+  {
+    "Time": "12:51",
+    "Parameter": "NIMAP",
+    "Value": "71.67"
+  },
+  {
+    "Time": "12:51",
+    "Parameter": "NISysABP",
+    "Value": "95"
+  },
+  {
+    "Time": "12:51",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "13:21",
+    "Parameter": "HR",
+    "Value": "89"
+  },
+  {
+    "Time": "13:21",
+    "Parameter": "NIDiasABP",
+    "Value": "50"
+  },
+  {
+    "Time": "13:21",
+    "Parameter": "NIMAP",
+    "Value": "65.33"
+  },
+  {
+    "Time": "13:21",
+    "Parameter": "NISysABP",
+    "Value": "96"
+  },
+  {
+    "Time": "13:21",
+    "Parameter": "RespRate",
+    "Value": "25"
+  },
+  {
+    "Time": "13:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "14:21",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "14:21",
+    "Parameter": "NIDiasABP",
+    "Value": "53"
+  },
+  {
+    "Time": "14:21",
+    "Parameter": "NIMAP",
+    "Value": "69.33"
+  },
+  {
+    "Time": "14:21",
+    "Parameter": "NISysABP",
+    "Value": "102"
+  },
+  {
+    "Time": "14:21",
+    "Parameter": "RespRate",
+    "Value": "26"
+  },
+  {
+    "Time": "14:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "HR",
+    "Value": "86"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "NIDiasABP",
+    "Value": "45"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "NIMAP",
+    "Value": "62"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "NISysABP",
+    "Value": "96"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "Temp",
+    "Value": "36.8"
+  },
+  {
+    "Time": "15:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "16:21",
+    "Parameter": "HR",
+    "Value": "82"
+  },
+  {
+    "Time": "16:21",
+    "Parameter": "NIDiasABP",
+    "Value": "43"
+  },
+  {
+    "Time": "16:21",
+    "Parameter": "NIMAP",
+    "Value": "60"
+  },
+  {
+    "Time": "16:21",
+    "Parameter": "NISysABP",
+    "Value": "94"
+  },
+  {
+    "Time": "16:21",
+    "Parameter": "RespRate",
+    "Value": "19"
+  },
+  {
+    "Time": "16:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "NIDiasABP",
+    "Value": "56"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "NIMAP",
+    "Value": "73.33"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "NISysABP",
+    "Value": "108"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "RespRate",
+    "Value": "23"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "Urine",
+    "Value": "450"
+  },
+  {
+    "Time": "17:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "18:21",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "18:21",
+    "Parameter": "NIDiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "18:21",
+    "Parameter": "NIMAP",
+    "Value": "75.67"
+  },
+  {
+    "Time": "18:21",
+    "Parameter": "NISysABP",
+    "Value": "113"
+  },
+  {
+    "Time": "18:21",
+    "Parameter": "RespRate",
+    "Value": "23"
+  },
+  {
+    "Time": "18:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "NIDiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "NIMAP",
+    "Value": "71.33"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "NISysABP",
+    "Value": "100"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "RespRate",
+    "Value": "24"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "Temp",
+    "Value": "36.8"
+  },
+  {
+    "Time": "18:51",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "HR",
+    "Value": "82"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "NIDiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "NIMAP",
+    "Value": "74.67"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "NISysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "RespRate",
+    "Value": "23"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "Temp",
+    "Value": "35.7"
+  },
+  {
+    "Time": "19:06",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "HR",
+    "Value": "88"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "NIDiasABP",
+    "Value": "57"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "NIMAP",
+    "Value": "74.67"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "NISysABP",
+    "Value": "110"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "RespRate",
+    "Value": "19"
+  },
+  {
+    "Time": "19:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "20:21",
+    "Parameter": "HR",
+    "Value": "83"
+  },
+  {
+    "Time": "20:21",
+    "Parameter": "NIDiasABP",
+    "Value": "51"
+  },
+  {
+    "Time": "20:21",
+    "Parameter": "NIMAP",
+    "Value": "69.33"
+  },
+  {
+    "Time": "20:21",
+    "Parameter": "NISysABP",
+    "Value": "106"
+  },
+  {
+    "Time": "20:21",
+    "Parameter": "RespRate",
+    "Value": "18"
+  },
+  {
+    "Time": "20:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "21:21",
+    "Parameter": "HR",
+    "Value": "82"
+  },
+  {
+    "Time": "21:21",
+    "Parameter": "NIDiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "21:21",
+    "Parameter": "NIMAP",
+    "Value": "76"
+  },
+  {
+    "Time": "21:21",
+    "Parameter": "NISysABP",
+    "Value": "106"
+  },
+  {
+    "Time": "21:21",
+    "Parameter": "RespRate",
+    "Value": "21"
+  },
+  {
+    "Time": "21:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "22:21",
+    "Parameter": "HR",
+    "Value": "80"
+  },
+  {
+    "Time": "22:21",
+    "Parameter": "NIDiasABP",
+    "Value": "55"
+  },
+  {
+    "Time": "22:21",
+    "Parameter": "NIMAP",
+    "Value": "72.33"
+  },
+  {
+    "Time": "22:21",
+    "Parameter": "NISysABP",
+    "Value": "107"
+  },
+  {
+    "Time": "22:21",
+    "Parameter": "RespRate",
+    "Value": "17"
+  },
+  {
+    "Time": "22:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "HR",
+    "Value": "81"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "NIDiasABP",
+    "Value": "71"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "NIMAP",
+    "Value": "87"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "NISysABP",
+    "Value": "119"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "RespRate",
+    "Value": "18"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "Temp",
+    "Value": "36.5"
+  },
+  {
+    "Time": "23:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "BUN",
+    "Value": "36"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "Creatinine",
+    "Value": "0.7"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "Glucose",
+    "Value": "161"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "HCO3",
+    "Value": "30"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "HCT",
+    "Value": "26.9"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "Mg",
+    "Value": "2.3"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "Platelets",
+    "Value": "285"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "K",
+    "Value": "4.3"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "Na",
+    "Value": "134"
+  },
+  {
+    "Time": "23:50",
+    "Parameter": "WBC",
+    "Value": "4.1"
+  },
+  {
+    "Time": "24:21",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "24:21",
+    "Parameter": "NIDiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "24:21",
+    "Parameter": "NIMAP",
+    "Value": "77"
+  },
+  {
+    "Time": "24:21",
+    "Parameter": "NISysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "24:21",
+    "Parameter": "RespRate",
+    "Value": "19"
+  },
+  {
+    "Time": "24:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "NIDiasABP",
+    "Value": "62"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "NIMAP",
+    "Value": "78.67"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "NISysABP",
+    "Value": "112"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "RespRate",
+    "Value": "21"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "Temp",
+    "Value": "36.8"
+  },
+  {
+    "Time": "24:36",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "24:51",
+    "Parameter": "HR",
+    "Value": "85"
+  },
+  {
+    "Time": "24:51",
+    "Parameter": "RespRate",
+    "Value": "15"
+  },
+  {
+    "Time": "24:51",
+    "Parameter": "Temp",
+    "Value": "36.6"
+  },
+  {
+    "Time": "24:51",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "HR",
+    "Value": "78"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "NIDiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "NIMAP",
+    "Value": "78.33"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "NISysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "Urine",
+    "Value": "500"
+  },
+  {
+    "Time": "25:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "26:21",
+    "Parameter": "HR",
+    "Value": "76"
+  },
+  {
+    "Time": "26:21",
+    "Parameter": "NIDiasABP",
+    "Value": "63"
+  },
+  {
+    "Time": "26:21",
+    "Parameter": "NIMAP",
+    "Value": "78.33"
+  },
+  {
+    "Time": "26:21",
+    "Parameter": "NISysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "26:21",
+    "Parameter": "RespRate",
+    "Value": "17"
+  },
+  {
+    "Time": "26:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "27:21",
+    "Parameter": "HR",
+    "Value": "74"
+  },
+  {
+    "Time": "27:21",
+    "Parameter": "NIDiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "27:21",
+    "Parameter": "NIMAP",
+    "Value": "77"
+  },
+  {
+    "Time": "27:21",
+    "Parameter": "NISysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "27:21",
+    "Parameter": "RespRate",
+    "Value": "17"
+  },
+  {
+    "Time": "27:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "HR",
+    "Value": "87"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "NIDiasABP",
+    "Value": "51"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "NIMAP",
+    "Value": "70.33"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "NISysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "RespRate",
+    "Value": "20"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "Temp",
+    "Value": "35.9"
+  },
+  {
+    "Time": "28:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "29:21",
+    "Parameter": "HR",
+    "Value": "83"
+  },
+  {
+    "Time": "29:21",
+    "Parameter": "NIDiasABP",
+    "Value": "69"
+  },
+  {
+    "Time": "29:21",
+    "Parameter": "NIMAP",
+    "Value": "83.33"
+  },
+  {
+    "Time": "29:21",
+    "Parameter": "NISysABP",
+    "Value": "112"
+  },
+  {
+    "Time": "29:21",
+    "Parameter": "RespRate",
+    "Value": "21"
+  },
+  {
+    "Time": "29:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "30:21",
+    "Parameter": "HR",
+    "Value": "80"
+  },
+  {
+    "Time": "30:21",
+    "Parameter": "NIDiasABP",
+    "Value": "53"
+  },
+  {
+    "Time": "30:21",
+    "Parameter": "NIMAP",
+    "Value": "68.33"
+  },
+  {
+    "Time": "30:21",
+    "Parameter": "NISysABP",
+    "Value": "99"
+  },
+  {
+    "Time": "30:21",
+    "Parameter": "RespRate",
+    "Value": "19"
+  },
+  {
+    "Time": "30:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "31:21",
+    "Parameter": "HR",
+    "Value": "80"
+  },
+  {
+    "Time": "31:21",
+    "Parameter": "NIDiasABP",
+    "Value": "46"
+  },
+  {
+    "Time": "31:21",
+    "Parameter": "NIMAP",
+    "Value": "65.67"
+  },
+  {
+    "Time": "31:21",
+    "Parameter": "NISysABP",
+    "Value": "105"
+  },
+  {
+    "Time": "31:21",
+    "Parameter": "RespRate",
+    "Value": "24"
+  },
+  {
+    "Time": "31:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "32:21",
+    "Parameter": "HR",
+    "Value": "81"
+  },
+  {
+    "Time": "32:21",
+    "Parameter": "NIDiasABP",
+    "Value": "48"
+  },
+  {
+    "Time": "32:21",
+    "Parameter": "NIMAP",
+    "Value": "65.67"
+  },
+  {
+    "Time": "32:21",
+    "Parameter": "NISysABP",
+    "Value": "101"
+  },
+  {
+    "Time": "32:21",
+    "Parameter": "RespRate",
+    "Value": "24"
+  },
+  {
+    "Time": "32:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "32:46",
+    "Parameter": "HCT",
+    "Value": "30"
+  },
+  {
+    "Time": "33:21",
+    "Parameter": "HR",
+    "Value": "86"
+  },
+  {
+    "Time": "33:21",
+    "Parameter": "RespRate",
+    "Value": "24"
+  },
+  {
+    "Time": "33:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "35:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "HR",
+    "Value": "84"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "NIDiasABP",
+    "Value": "75"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "NIMAP",
+    "Value": "85"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "NISysABP",
+    "Value": "105"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "RespRate",
+    "Value": "27"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "Temp",
+    "Value": "36.2"
+  },
+  {
+    "Time": "36:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "37:21",
+    "Parameter": "HR",
+    "Value": "79"
+  },
+  {
+    "Time": "37:21",
+    "Parameter": "NIDiasABP",
+    "Value": "60"
+  },
+  {
+    "Time": "37:21",
+    "Parameter": "NIMAP",
+    "Value": "75.67"
+  },
+  {
+    "Time": "37:21",
+    "Parameter": "NISysABP",
+    "Value": "107"
+  },
+  {
+    "Time": "37:21",
+    "Parameter": "RespRate",
+    "Value": "21"
+  },
+  {
+    "Time": "37:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "38:21",
+    "Parameter": "Urine",
+    "Value": "320"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "HR",
+    "Value": "82"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "NIDiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "NIMAP",
+    "Value": "77"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "NISysABP",
+    "Value": "109"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "RespRate",
+    "Value": "22"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "Temp",
+    "Value": "36.4"
+  },
+  {
+    "Time": "39:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "41:21",
+    "Parameter": "HR",
+    "Value": "80"
+  },
+  {
+    "Time": "41:21",
+    "Parameter": "NIDiasABP",
+    "Value": "73"
+  },
+  {
+    "Time": "41:21",
+    "Parameter": "NIMAP",
+    "Value": "87.33"
+  },
+  {
+    "Time": "41:21",
+    "Parameter": "NISysABP",
+    "Value": "116"
+  },
+  {
+    "Time": "41:21",
+    "Parameter": "RespRate",
+    "Value": "20"
+  },
+  {
+    "Time": "41:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "GCS",
+    "Value": "15"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "HR",
+    "Value": "76"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "NIDiasABP",
+    "Value": "75"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "NIMAP",
+    "Value": "89"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "NISysABP",
+    "Value": "117"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "RespRate",
+    "Value": "21"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "Temp",
+    "Value": "35.7"
+  },
+  {
+    "Time": "43:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  },
+  {
+    "Time": "45:21",
+    "Parameter": "HR",
+    "Value": "74"
+  },
+  {
+    "Time": "45:21",
+    "Parameter": "NIDiasABP",
+    "Value": "64"
+  },
+  {
+    "Time": "45:21",
+    "Parameter": "NIMAP",
+    "Value": "78.67"
+  },
+  {
+    "Time": "45:21",
+    "Parameter": "NISysABP",
+    "Value": "108"
+  },
+  {
+    "Time": "45:21",
+    "Parameter": "RespRate",
+    "Value": "18"
+  },
+  {
+    "Time": "47:21",
+    "Parameter": "HR",
+    "Value": "77"
+  },
+  {
+    "Time": "47:21",
+    "Parameter": "NIDiasABP",
+    "Value": "61"
+  },
+  {
+    "Time": "47:21",
+    "Parameter": "NIMAP",
+    "Value": "76.67"
+  },
+  {
+    "Time": "47:21",
+    "Parameter": "NISysABP",
+    "Value": "108"
+  },
+  {
+    "Time": "47:21",
+    "Parameter": "RespRate",
+    "Value": "19"
+  },
+  {
+    "Time": "47:21",
+    "Parameter": "Weight",
+    "Value": "75.8"
+  }
+]
