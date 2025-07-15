@@ -42,7 +42,7 @@ function getValue(patient: Vital, key: string) {
   
 }
 const Matrix: React.FC<MatrixProps> = ({ data, onClassifyClick, selectedDisease }) => {
-  console.log("Matrix component rendered with data:", data);
+  // console.log("Matrix component rendered with data:", data);
 
   return (
     <div className="w-full overflow-x-auto px-4 mt-12">
