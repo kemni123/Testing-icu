@@ -3,9 +3,22 @@
 import React, { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 
-const ICUType = dynamic(() => import("@/components/Reports/ICUType"), { ssr: false });
-const MechVenti = dynamic(() => import("@/components/Reports/MechVenti"), { ssr: false });
-const GenderAgeReport = dynamic(() => import("@/components/Reports/GenderAgeReport"), { ssr: false });
+const ICUType = dynamic(() => import("@/components/Reports/ICUType"), {
+  ssr: false,
+});
+
+const LengthOfStay = dynamic(
+  () => import("@/components/Reports/LengthOfStay"),
+  { ssr: false }
+);
+const MechVenti = dynamic(() => import("@/components/Reports/MechVenti"), {
+  ssr: false,
+});
+const GenderAgeReport = dynamic(
+  () => import("@/components/Reports/GenderAgeReport"),
+  { ssr: false }
+);
+import SurvivalReport from "@/components/Reports/SurvivalReport";
 
 const REPORTS = [
   { id: "icu", label: "ICU Type Report" },
@@ -14,14 +27,19 @@ const REPORTS = [
   { id: "no.ofBeds", label: "Number of Beds Report" },
   { id: "lengthOfStay", label: "Length of Stay Report" },
   { id: "gender_age", label: "Gender and Age Distribution Report" },
+  { id: "survival", label: "Survival Analysis Report" }, 
+
 ];
 
 export default function ReportsPage() {
   const [selectedReport, setSelectedReport] = useState<string | null>(null);
   const [icuData, setIcuData] = useState<any[]>([]);
-  const [mechVentData, setMechVentData] = useState<{ ventilated: any[]; nonVentilated: any[] }>({
+  const [mechVentData, setMechVentData] = useState<{
+    ventilated: any[];
+    nonVentilated: any[];
+  }>({
     ventilated: [],
-    nonVentilated: []
+    nonVentilated: [],
   });
   const [genderAgeData, setGenderAgeData] = useState<any>(null);
 
@@ -65,35 +83,109 @@ export default function ReportsPage() {
     }
   };
 
+  const [survivalData, setSurvivalData] = useState<any[]>([]);
+  const fetchSurvivalData = async () => {
+    try {
+      const res = await fetch("/api/reports/survival-data");
+      const data = await res.json();
+      setSurvivalData(data);
+    } catch (err) {
+      console.error("Error loading survival data:", err);
+    }
+  };
+
+  useEffect(() => {
+    if (selectedReport === "icu") {
+      fetchICUData();
+    } else if (selectedReport === "mechvent") {
+      fetchMechVentData();
+    } else if (selectedReport === "gender_age") {
+      fetchGenderAgeData();
+    } else if (selectedReport === "survival") {
+      fetchSurvivalData();
+    } else if (selectedReport === "lengthOfStay") {
+      fetchLengthOfStay();
+    }
+  }, [selectedReport]);
+
+  const [lengthStayData, setLengthStayData] = useState<any[]>([]);
+
+  const fetchLengthOfStay = async () => {
+    try {
+      const res = await fetch("/api/reports/length-of-stay");
+      const data = await res.json();
+      setLengthStayData(data);
+    } catch (err) {
+      console.error("Error loading length of stay data:", err);
+    }
+  };
+ 
+
+
+
+
   const renderReport = () => {
     switch (selectedReport) {
       case "icu":
         return (
           <>
-            <h1 className="text-2xl font-bold text-gray-800 mb-4">ICU Type Report</h1>
+            <h1 className="text-2xl font-bold text-gray-800 mb-4">
+              ICU Type Report
+            </h1>
             <ICUType data={icuData} />
           </>
         );
       case "mechvent":
         return (
           <>
-            <h1 className="text-2xl font-bold text-gray-800 mb-4">Mechanical Ventilation Report</h1>
+            <h1 className="text-2xl font-bold text-gray-800 mb-4">
+              Mechanical Ventilation Report
+            </h1>
             <MechVenti data={mechVentData} />
           </>
         );
       case "gender_age":
         return (
           <>
-            <h1 className="text-2xl font-bold text-gray-800 mb-4">Gender and Age Distribution Report</h1>
+            <h1 className="text-2xl font-bold text-gray-800 mb-4">
+              Gender and Age Distribution Report
+            </h1>
             <GenderAgeReport data={genderAgeData} />
           </>
         );
       case "mortality":
-        return <div className="text-gray-600 text-center italic mb-10 text-lg font-semibold">Mortality Report coming soon...</div>;
+        return (
+          <div className="text-gray-600 text-center italic mb-10 text-lg font-semibold">
+            Mortality Report coming soon...
+          </div>
+        );
       case "no.ofBeds":
-        return <div className="text-gray-600 mb-10 text-lg font-semibold text-center italic">Number of Beds Report coming soon...</div>;
+        return (
+          <div className="text-gray-600 mb-10 text-lg font-semibold text-center italic">
+            Number of Beds Report coming soon...
+          </div>
+        );
+     
+      case "survival":
+        return (
+          <>
+            <h1 className="text-2xl font-bold text-gray-800 mb-4">
+              Survival Analysis Report
+            </h1>
+            <SurvivalReport data={survivalData} />
+          </>
+        );
       case "lengthOfStay":
-        return <div className="text-gray-600 text-center italic mt-10 mb-10 text-lg font-semibold">Length of Stay Report coming soon...</div>;
+        return (
+          <>
+            <h1 className="text-2xl font-bold text-gray-800 mb-4">
+              Length of Stay Report
+            </h1>
+            <LengthOfStay data={lengthStayData} />
+          </>
+        );
+       
+
       default:
         return (
           <div className="text-gray-500 text-center text-lg italic pt-10">
@@ -124,7 +216,9 @@ export default function ReportsPage() {
       </aside>
 
       {/* Main Content */}
-      <main className="flex-1 p-6 space-y-10 overflow-auto">{renderReport()}</main>
+      <main className="flex-1 p-6 space-y-10 overflow-auto">
+        {renderReport()}
+      </main>
     </div>
   );
 }
