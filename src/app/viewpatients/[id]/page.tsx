@@ -119,3 +119,6 @@ const PatientPage = async ({ params }: { params: { id: string } }) => {
 };
 
 export default PatientPage;
+
+
+

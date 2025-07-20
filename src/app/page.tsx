@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 import logo from "@/assets/logo.png";
 import Link from "next/link";
-import { FaExclamationTriangle } from "react-icons/fa";
+import {  FaHeartbeat } from "react-icons/fa";
 import About from "@/components/About";
 import Result from "@/components/Result/Result";
 import FormDataComponent from "@/components/FormData/FormData";
@@ -224,6 +224,19 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
      
 
       <main className="p-8 max-w-6xl mx-auto">
+       {/* ICU Mortality Prediction Card */}
+<div className="flex items-center justify-center bg-white shadow-lg rounded-2xl py-6 px-8 mb-10 transition-all duration-300 hover:shadow-xl">
+  <div className="flex items-center gap-5">
+    <div className="bg-blue-100 text-blue-700 rounded-full p-4 shadow-md">
+      <FaHeartbeat className="text-2xl" />
+    </div>
+    <h1 className="text-3xl font-bold text-blue-800 tracking-wide">
+      ICU Mortality Prediction
+    </h1>
+  </div>
+</div>
+
+
         <div>
           <section className="bg-white shadow-lg p-10 rounded-3xl hover:shadow-xl transition duration-300">
             <form onSubmit={handleSubmit} className="space-y-12">

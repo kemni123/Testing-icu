@@ -14,3 +14,6 @@ export const GET = async (req: Request, { params }: { params: { id: string } }) 
     return new NextResponse("Database Error", { status: 500 });
   }
 };
+
+
+

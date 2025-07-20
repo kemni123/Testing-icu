@@ -2,10 +2,12 @@
 
 import React, { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
+const PatientIndividualReport = dynamic(() => import("@/components/Reports/PatientIndividualReport"), { ssr: false });
 
 const ICUType = dynamic(() => import("@/components/Reports/ICUType"), {
   ssr: false,
 });
+import SapsSofa from "@/components/Reports/SapsSpfa";
 
 const LengthOfStay = dynamic(
   () => import("@/components/Reports/LengthOfStay"),
@@ -19,6 +21,11 @@ const GenderAgeReport = dynamic(
   { ssr: false }
 );
 import SurvivalReport from "@/components/Reports/SurvivalReport";
+const FutureHRPatientReport = dynamic(
+  () => import("@/components/Reports/FutureHRPatient"),
+  { ssr: false }
+);
+const ComparisonPatientReport = dynamic(() => import("@/components/Reports/ComparisonPatientReport"), { ssr: false });
 
 const REPORTS = [
   { id: "icu", label: "ICU Type Report" },
@@ -27,9 +34,13 @@ const REPORTS = [
   { id: "no.ofBeds", label: "Number of Beds Report" },
   { id: "lengthOfStay", label: "Length of Stay Report" },
   { id: "gender_age", label: "Gender and Age Distribution Report" },
-  { id: "survival", label: "Survival Analysis Report" }, 
-
+  { id: "survival", label: "Survival Analysis Report" },
+  { id: "saps_sofa", label: "SAPS & SOFA Report" },
+  { id: "future_hr", label: "Future HR Patient Report" },
+  { id: "individual", label: "Patient Individual Report" },
+  { id: "compare", label: "Comparison Patient ID Report" }, 
 ];
+
 
 export default function ReportsPage() {
   const [selectedReport, setSelectedReport] = useState<string | null>(null);
@@ -50,7 +61,10 @@ export default function ReportsPage() {
       fetchMechVentData();
     } else if (selectedReport === "gender_age") {
       fetchGenderAgeData();
+    } else if (selectedReport === "saps_sofa") {
+      fetchSapsSofaData();
     }
+
   }, [selectedReport]);
 
   const fetchICUData = async () => {
@@ -93,6 +107,17 @@ export default function ReportsPage() {
       console.error("Error loading survival data:", err);
     }
   };
+  const [sapsSofaData, setSapsSofaData] = useState<any[]>([]);
+
+  const fetchSapsSofaData = async () => {
+    try {
+      const res = await fetch("/api/reports/saps-sofa");
+      const data = await res.json();
+      setSapsSofaData(data);
+    } catch (err) {
+      console.error("Error loading SAPS & SOFA data:", err);
+    }
+  };
 
   useEffect(() => {
     if (selectedReport === "icu") {
@@ -119,10 +144,6 @@ export default function ReportsPage() {
       console.error("Error loading length of stay data:", err);
     }
   };
- 
-
-
-
 
   const renderReport = () => {
     switch (selectedReport) {
@@ -165,7 +186,7 @@ export default function ReportsPage() {
             Number of Beds Report coming soon...
           </div>
         );
-     
+
       case "survival":
         return (
           <>
@@ -184,7 +205,40 @@ export default function ReportsPage() {
             <LengthOfStay data={lengthStayData} />
           </>
         );
-       
+      case "saps_sofa":
+        return (
+          <>
+            <h1 className="text-2xl font-bold text-gray-800 mb-4">
+              SAPS & SOFA Score Report
+            </h1>
+            <SapsSofa data={sapsSofaData} />
+          </>
+        );
+        case "future_hr":
+  return (
+    <>
+      <h1 className="text-2xl font-bold text-gray-800 mb-4">
+        Future HR Patient Report
+      </h1>
+      <FutureHRPatientReport />
+    </>
+  );
+  case "individual":
+  return (
+    <>
+      <h1 className="text-2xl font-bold text-gray-800 mb-4">Patient Individual Report</h1>
+      <PatientIndividualReport />
+    </>
+  );
+case "compare":
+  return (
+    <>
+      <h1 className="text-2xl font-bold text-gray-800 mb-4">Comparison Patient ID Report</h1>
+      <ComparisonPatientReport />
+    </>
+  );
+
+
 
       default:
         return (
