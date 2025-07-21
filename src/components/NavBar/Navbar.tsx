@@ -28,13 +28,13 @@ const Navbar = () => {
 
       {/* Nav Links */}
       <div className="flex gap-3 items-center">
-        {/* <Link
-          href="#about"
+        <Link
+          href="/"
           className="flex items-center gap-2 text-blue-700 hover:text-blue-900 px-4 py-2 rounded-md font-medium transition duration-200 border border-blue-300 hover:bg-blue-50 shadow-sm"
         >
-          <FaInfoCircle />
-          <span className="hidden sm:inline">About</span>
-        </Link> */}
+          {/* <FaInfoCircle /> */}
+          <span className="hidden sm:inline">Form</span>
+        </Link>
 
         <Link
           href="/dashboard"

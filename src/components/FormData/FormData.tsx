@@ -178,6 +178,8 @@
 "use client";
 
 import { FaVial, FaExclamationTriangle } from "react-icons/fa";
+import { FaUserDoctor } from "react-icons/fa6";
+import DoctorInfoCard from "../DoctorInfoCard/DoctorInfoCard";
 
 interface FormDataProps {
   formData: Record<string, string>;
@@ -324,7 +326,7 @@ const FormDataComponent: React.FC<FormDataProps> = ({
                 )}
                 {validationErrors[name] && (
                   <div className="mt-2 flex items-center text-sm text-red-700 bg-red-100 px-3 py-2 rounded-md border border-red-300">
-                    <FaExclamationTriangle className="mr-2 text-red-500" />
+                    <FaUserDoctor  className="mr-2 text-red-500" />
                     <span>{validationErrors[name]}</span>
                   </div>
                 )}
@@ -333,7 +335,7 @@ const FormDataComponent: React.FC<FormDataProps> = ({
           }
         )}
       </div>
-
+      <DoctorInfoCard />
       <div className="bg-white mt-10 p-6 rounded-xl shadow-sm border border-gray-200">
         <h3 className="text-xl font-semibold text-black mb-6 text-center flex items-center justify-center gap-2">
           <FaVial className="text-blue-600" />
