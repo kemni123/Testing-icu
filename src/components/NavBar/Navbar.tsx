@@ -4,10 +4,11 @@ import Link from "next/link";
 import Image from "next/image";
 import logo from "@/assets/logo.png";
 import {
-  FaInfoCircle,
   FaTachometerAlt,
   FaUsers,
 } from "react-icons/fa";
+import { SiReacthookform } from "react-icons/si";
+
 
 const Navbar = () => {
   return (
@@ -32,7 +33,7 @@ const Navbar = () => {
           href="/"
           className="flex items-center gap-2 text-blue-700 hover:text-blue-900 px-4 py-2 rounded-md font-medium transition duration-200 border border-blue-300 hover:bg-blue-50 shadow-sm"
         >
-          {/* <FaInfoCircle /> */}
+          <SiReacthookform  />
           <span className="hidden sm:inline">Form</span>
         </Link>
 
