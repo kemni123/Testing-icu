@@ -8,6 +8,7 @@ const Page = () => {
   const [data, setData] = useState([]);
   const [searchName, setSearchName] = useState("");
   const [searchId, setSearchId] = useState("");
+  const [genderFilter, setGenderFilter] = useState("all");
   const [filteredData, setFilteredData] = useState([]);
   const [currentPage, setCurrentPage] = useState(1);
   const [sortOption, setSortOption] = useState("");
@@ -28,10 +29,11 @@ const Page = () => {
     fetchData();
   }, []);
 
-  const applySearchAndSort = (nameTerm: string, idTerm: string, sort: string) => {
+  const applySearchAndSort = (nameTerm: string, idTerm: string, sort: string, gender: string) => {
     let filtered = data.filter((patient: any) =>
       patient.patientname.toLowerCase().includes(nameTerm) &&
-      patient._id.toLowerCase().includes(idTerm)
+      patient._id.toLowerCase().includes(idTerm) &&
+      (gender === "all" || patient.gender.toLowerCase() === gender)
     );
 
     switch (sort) {
@@ -55,21 +57,28 @@ const Page = () => {
   const handleSearchName = (e: React.ChangeEvent<HTMLInputElement>) => {
     const term = e.target.value.toLowerCase();
     setSearchName(term);
-    applySearchAndSort(term, searchId, sortOption);
+    applySearchAndSort(term, searchId, sortOption, genderFilter);
     setCurrentPage(1);
   };
 
   const handleSearchId = (e: React.ChangeEvent<HTMLInputElement>) => {
     const term = e.target.value.toLowerCase();
     setSearchId(term);
-    applySearchAndSort(searchName, term, sortOption);
+    applySearchAndSort(searchName, term, sortOption, genderFilter);
     setCurrentPage(1);
   };
 
   const handleSortChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
     const option = e.target.value;
     setSortOption(option);
-    applySearchAndSort(searchName, searchId, option);
+    applySearchAndSort(searchName, searchId, option, genderFilter);
+  };
+
+  const handleGenderChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const selectedGender = e.target.value;
+    setGenderFilter(selectedGender);
+    applySearchAndSort(searchName, searchId, sortOption, selectedGender);
+    setCurrentPage(1);
   };
 
   const totalPages = Math.ceil(filteredData.length / patientsPerPage);
@@ -84,7 +93,7 @@ const Page = () => {
 
   return (
     <div className="bg-gray-50 min-h-screen p-6 max-w-7xl mx-auto font-sans">
-      
+
       {/* Heading with icon */}
       <div className="flex items-center justify-center bg-white shadow-md rounded-xl py-5 px-6 mb-8">
         <div className="flex items-center gap-4">
@@ -95,8 +104,9 @@ const Page = () => {
         </div>
       </div>
 
-      {/* Search & Sort */}
-      <div className="grid md:grid-cols-3 gap-4 mb-6">
+      {/* Filters: Search + Sort + Gender */}
+      <div className="grid md:grid-cols-4 gap-4 mb-6">
+
         {/* Search by ID */}
         <div className="flex items-center gap-2 bg-white border border-blue-200 rounded-lg px-3 py-2 shadow-sm">
           <FaSearch className="text-blue-500" />
@@ -121,7 +131,7 @@ const Page = () => {
           />
         </div>
 
-        {/* Sort */}
+        {/* Sort Option */}
         <div className="flex items-center gap-2 bg-white border border-blue-200 rounded-lg px-3 py-2 shadow-sm">
           <FaSort className="text-blue-500" />
           <select
@@ -136,9 +146,23 @@ const Page = () => {
             <option value="age-desc">Age (High → Low)</option>
           </select>
         </div>
+
+        {/* Gender Filter */}
+        <div className="flex items-center gap-2 bg-white border border-blue-200 rounded-lg px-3 py-2 shadow-sm">
+          <FaUserMd className="text-blue-500" />
+          <select
+            value={genderFilter}
+            onChange={handleGenderChange}
+            className="flex-1 outline-none bg-transparent text-gray-700"
+          >
+            <option value="all">All Genders</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
       </div>
 
-      {/* Table */}
+      {/* Patient Table */}
       {currentPatients.length === 0 ? (
         <p className="text-center text-gray-500">No patients found.</p>
       ) : (
@@ -164,7 +188,7 @@ const Page = () => {
                   <td className="px-6 py-4 border-b">{patient._id}</td>
                   <td className="px-6 py-4 border-b">{patient.patientname}</td>
                   <td className="px-6 py-4 border-b">{patient.age}</td>
-                  <td className="px-6 py-4 border-b">{patient.gender}</td>
+                  <td className="px-6 py-4 border-b capitalize">{patient.gender}</td>
                 </tr>
               ))}
             </tbody>

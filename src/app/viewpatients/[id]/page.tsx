@@ -34,8 +34,8 @@ const PatientPage = async ({ params }: { params: { id: string } }) => {
           <div><strong>Patient Name:</strong> {patient.patientname}</div>
           <div><strong>Age:</strong> {patient.age}</div>
           <div><strong>Gender:</strong> {patient.gender}</div>
-          {/* <div><strong>Date/Time:</strong> {new Date(patient.createdAt).toLocaleString()}</div> */}
-          {/* <div><strong>Doctor:</strong> Dr. A.K. Sharma</div> */}
+          <div><strong>Date/Time:</strong> {new Date(patient.createdAt).toLocaleString()}</div> 
+           <div><strong>Doctor:</strong> Dr. A.K. Sharma</div>
         </div>
       </section>
 
