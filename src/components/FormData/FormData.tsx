@@ -334,7 +334,9 @@ const FormDataComponent: React.FC<FormDataProps> = ({
             );
           }
         )}
+        
       </div>
+      
       <DoctorInfoCard />
       <div className="bg-white mt-10 p-6 rounded-xl shadow-sm border border-gray-200">
         <h3 className="text-xl font-semibold text-black mb-6 text-center flex items-center justify-center gap-2">

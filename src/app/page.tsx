@@ -4,13 +4,12 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 import logo from "@/assets/logo.png";
 import Link from "next/link";
-import {  FaHeartbeat } from "react-icons/fa";
+import { FaHeartbeat } from "react-icons/fa";
 import About from "@/components/About";
 import Result from "@/components/Result/Result";
 import FormDataComponent from "@/components/FormData/FormData";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-
 
 export default function HomePage() {
   const parameterLabels = [
@@ -85,7 +84,7 @@ export default function HomePage() {
   const [prediction, setPrediction] = useState<number | null>(null);
   const [ageUnit, setAgeUnit] = useState<"years" | "months" | "days">("years");
   const [showResults, setShowResults] = useState(false);
-const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(false);
   const handleReset = () => {
     const resetForm = Object.fromEntries(allFormKeys.map((key) => [key, ""]));
     setFormData(resetForm);
@@ -152,41 +151,52 @@ const [loading, setLoading] = useState(false);
     setValidationErrors({ ...validationErrors, [name]: errorMsg });
   };
 
-const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-  e.preventDefault();
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
 
-  const hasErrors = Object.values(validationErrors).some((error) => error);
-  if (hasErrors) return;
+    const hasErrors = Object.values(validationErrors).some((error) => error);
+    if (hasErrors) return;
 
-  const emptyFields = allFormKeys.filter((key) => !formData[key]);
-  if (emptyFields.length > 0) return;
+    const emptyFields = allFormKeys.filter((key) => !formData[key]);
+    if (emptyFields.length > 0) return;
 
-  setLoading(true);
+    setLoading(true);
 
-  // Calculate prediction here
-  const fakePrediction = Math.random() * 100;
-  setPrediction(Number(fakePrediction.toFixed(2)));
+    // Calculate prediction here
+    const fakePrediction = Math.random() * 100;
+    setPrediction(Number(fakePrediction.toFixed(2)));
 
-  try {
-    const response = await fetch("/api/Form", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(formData),
-    });
-
-    if (response.ok) {
-      setShowResults(true);
-      toast.success("Patient data saved to database!", {
-        theme: "dark",
-        onClose: () => setLoading(true),
-        autoClose: 5000, 
-        closeOnClick: false,
-        pauseOnHover: false,
-        draggable: false,
-        progress: undefined,
+    try {
+      const response = await fetch("/api/Form", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
       });
-    } else {
-      toast.error("Failed to save data to database.", {
+
+      if (response.ok) {
+        setShowResults(true);
+        toast.success("Patient data saved to database!", {
+          theme: "dark",
+          onClose: () => setLoading(true),
+          autoClose: 5000,
+          closeOnClick: false,
+          pauseOnHover: false,
+          draggable: false,
+          progress: undefined,
+        });
+      } else {
+        toast.error("Failed to save data to database.", {
+          theme: "dark",
+          onClose: () => setLoading(false),
+          autoClose: 5000,
+          closeOnClick: false,
+          pauseOnHover: false,
+          draggable: false,
+          progress: undefined,
+        });
+      }
+    } catch (error) {
+      toast.error("Error connecting to database.", {
         theme: "dark",
         onClose: () => setLoading(false),
         autoClose: 5000,
@@ -196,18 +206,7 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         progress: undefined,
       });
     }
-  } catch (error) {
-    toast.error("Error connecting to database.", {
-      theme: "dark",
-      onClose: () => setLoading(false),
-      autoClose: 5000,
-      closeOnClick: false,
-      pauseOnHover: false,
-      draggable: false,
-      progress: undefined,
-    });
-  }
-};
+  };
 
   const calculateScores = () => {
     return {
@@ -221,21 +220,18 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white-50 to-blue-50">
-     
-
       <main className="p-8 max-w-6xl mx-auto">
-       {/* ICU Mortality Prediction Card */}
-<div className="flex items-center justify-center bg-white shadow-lg rounded-2xl py-6 px-8 mb-10 transition-all duration-300 hover:shadow-xl">
-  <div className="flex items-center gap-5">
-    <div className="bg-blue-100 text-blue-700 rounded-full p-4 shadow-md">
-      <FaHeartbeat className="text-2xl" />
-    </div>
-    <h1 className="text-3xl font-bold text-blue-800 tracking-wide">
-      ICU Mortality Prediction
-    </h1>
-  </div>
-</div>
-
+        {/* ICU Mortality Prediction Card */}
+        <div className="flex items-center justify-center bg-white shadow-lg rounded-2xl py-6 px-8 mb-10 transition-all duration-300 hover:shadow-xl">
+          <div className="flex items-center gap-5">
+            <div className="bg-blue-100 text-blue-700 rounded-full p-4 shadow-md">
+              <FaHeartbeat className="text-2xl" />
+            </div>
+            <h1 className="text-3xl font-bold text-blue-800 tracking-wide">
+              ICU Mortality Prediction
+            </h1>
+          </div>
+        </div>
 
         <div>
           <section className="bg-white shadow-lg p-10 rounded-3xl hover:shadow-xl transition duration-300">
@@ -280,9 +276,8 @@ const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
 
         <div className="text-center mt-10">
           <button
-           className="text-black bg-blue-200 border border-blue-900 px-12 py-3 rounded-3xl shadow-lg
+            className="text-black bg-blue-200 border border-blue-900 px-12 py-3 rounded-3xl shadow-lg
       hover:bg-blue-300 hover:border-blue-950 hover:shadow-xl transition duration-300 text-xl font-semibold"
-  
           >
             Print PDF
           </button>
