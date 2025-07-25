@@ -276,9 +276,11 @@ export default function HomePage() {
 
         <div className="text-center mt-10">
           <button
-            className="text-black bg-blue-200 border border-blue-900 px-12 py-3 rounded-3xl shadow-lg
+          onClick={() => window.print()}
+
+      className="text-black bg-blue-200 border border-blue-900 px-12 py-3 rounded-3xl shadow-lg
       hover:bg-blue-300 hover:border-blue-950 hover:shadow-xl transition duration-300 text-xl font-semibold"
-          >
+                 >
             Print PDF
           </button>
         </div>
